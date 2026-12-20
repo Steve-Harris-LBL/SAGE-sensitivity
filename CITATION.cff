@@ -18,6 +18,8 @@ keywords:
   - battery energy storage system
   - degradation modeling
   - grid-scale storage
+doi: "10.5281/zenodo.25434852"
+repository-code: "https://github.com/Steve-Harris-LBL/SAGE-sensitivity"
 references:
   - type: software
     title: "SAGE: Synthetic Aging for a Grid Environment"

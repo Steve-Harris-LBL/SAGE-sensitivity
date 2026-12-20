@@ -22,6 +22,10 @@ All paths are under `Codes/`, the root the scripts expect. Many scripts find tha
 | `_ops/`, top-level `.py` files | Shared helpers: the training policy and the feasible-region check. |
 | `software_versions/` | The Python packages installed where the fits were made and where the saved models were re-evaluated. |
 
+## Data
+
+This code is archived at Zenodo as version 1.0.0, DOI 10.5281/zenodo.25434852. The simulation records of both price scenarios, the fitted models and the scores are a separate Zenodo record, DOI 10.5281/zenodo.25434977. `MANIFEST_DATA.csv` lists every file in that record with its size and SHA-256 hash.
+
 ## Which records give which results
 
 Section S9 of the Supplementary Material gives the full mapping. In brief:
