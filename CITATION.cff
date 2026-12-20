@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and the archived version."
+title: "Sensitivity analysis of grid-battery service life and revenue: code"
+type: software
+license: BSD-3-Clause
+version: "1.0.0"
+date-released: "2026-12-19"
+authors:
+  - family-names: Noack
+    given-names: Marcus M.
+    affiliation: Lawrence Berkeley National Laboratory
+  - family-names: Harris
+    given-names: Stephen J.
+    affiliation: Lawrence Berkeley National Laboratory
+keywords:
+  - sensitivity analysis
+  - Gaussian process
+  - battery energy storage system
+  - degradation modeling
+  - grid-scale storage
+references:
+  - type: software
+    title: "SAGE: Synthetic Aging for a Grid Environment"
+    version: "1.0.0"
+    authors:
+      - family-names: Harris
+        given-names: Stephen J.
+      - family-names: Esquivel
+        given-names: Paolo
+      - family-names: Gasper
+        given-names: Paul
+    doi: "10.5281/zenodo.25431387"
+    repository-code: "https://github.com/Steve-Harris-LBL/SAGE"
+preferred-citation:
+  type: article
+  title: "Sensitivity Analysis of Grid-Battery Service Life and Revenue: A Demonstration with SAGE"
+  authors:
+    - family-names: Noack
+      given-names: Marcus M.
+    - family-names: Harris
+      given-names: Stephen J.
+  journal: "Batteries"
+  status: submitted
